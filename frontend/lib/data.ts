@@ -28,14 +28,48 @@ export const slides: Slide[] = [
 
 // `icon` must match a key in components/CategoryIcon.tsx
 export const categories: Category[] = [
-  { name: "Watches", href: "/shop/watches", icon: "watch" },
-  { name: "Bags", href: "/shop/bags", icon: "bag" },
-  { name: "Beauty", href: "/shop/beauty", icon: "sparkles" },
-  { name: "Clothing", href: "/shop/clothing", icon: "shirt" },
-  { name: "Accessories", href: "/shop/accessories", icon: "glasses" },
-  { name: "Shoes", href: "/shop/shoes", icon: "footprints" },
-  { name: "Lifestyle", href: "/shop/lifestyle", icon: "heart" },
-  { name: "More", href: "/shop", icon: "more" },
+  { name: "Computer", href: "/category/computer", icon: "computer" },
+  {
+    name: "Scanners & Printers",
+    href: "/category/scanners-printers",
+    icon: "scanners_printers",
+  },
+  {
+    name: "Conferencing",
+    href: "/category/conferencing",
+    icon: "conferencing",
+  },
+  { name: "Networking", href: "/category/networking", icon: "networking" },
+  {
+    name: "Servers & Workstations",
+    href: "/category/servers-workstations",
+    icon: "servers_workstations",
+  },
+  {
+    name: "POS & Digital Signage",
+    href: "/category/pos-digital-signage",
+    icon: "pos_signage",
+  },
+  { name: "Software", href: "/category/software", icon: "software" },
+  {
+    name: "Power Management",
+    href: "/category/power-management",
+    icon: "power_management",
+  },
+  { name: "Electronics", href: "/category/electronics", icon: "electronics" },
+  {
+    name: "Office Solutions",
+    href: "/category/office-solutions",
+    icon: "office_solutions",
+  },
+  {
+    name: "Data Storage",
+    href: "/category/data-storage",
+    icon: "data_storage",
+  },
+  { name: "Radio", href: "/category/radio", icon: "radio" },
+  { name: "Brands", href: "/category/brands", icon: "brands" },
+  
 ];
 
 export const products: Product[] = [
