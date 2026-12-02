@@ -1,4 +1,5 @@
 import CategoryGrid from "@/components/CategoryGrid";
+import CategorySection from "@/components/CategorySection";
 import CategorySidebar from "@/components/CategorySidebar";
 import HeroCarousel from "@/components/HeroCarousel";
 import PerkCards from "@/components/PerkCards";
@@ -15,7 +16,8 @@ export default function HomePage() {
         <PromoBanner />
       </div>
 
-      <CategoryGrid />
+      
+      <CategorySection/>
       <PerkCards />
       <ProductSection title="Recommended" href="/shop" products={products.slice(0, 4)} />
       <ProductSection title="New arrivals" href="/shop/new" products={products.slice(4)} />
