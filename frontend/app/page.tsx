@@ -1,4 +1,3 @@
-import CategoryGrid from "@/components/CategoryGrid";
 import CategorySection from "@/components/CategorySection";
 import CategorySidebar from "@/components/CategorySidebar";
 import HeroCarousel from "@/components/HeroCarousel";
